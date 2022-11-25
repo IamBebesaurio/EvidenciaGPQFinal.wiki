@@ -21,3 +21,5 @@ Mediante el uso de arreglos bidimensionales va almacenan y solicitando los datos
 Acceso
 comprueba la id y contraseña del usuario para el acceso al programa
 • Guías
+Es necesario la descarga del repositorio, descomprimirlo y ejecutarlo para esto hay que abrir nuestro código desde la aplicación correspondiente.
+JAR para la creación del JAR fue necesario abrir la aplicación de IntelliJ en el apartado de file-project structure-Artifacts una vez creado solo fue cuestión de ingresarlo en el reposotorio.
