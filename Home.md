@@ -9,7 +9,7 @@ El programa realiza las siguientes acciones:
 mediante un identificador y una contraseña.
 
 • Proyecto
-![](https://drive.google.com/file/d/1n_qjKRiRkc071CFUM32XVACb7wb5HZbM/view?usp=sharing)
+![Diagrama de flujo](https://drive.google.com/file/d/1n_qjKRiRkc071CFUM32XVACb7wb5HZbM/view?usp=sharing)
 Echo con una sola clase donde se albergan distintas funciones.
 Tal es son el:
 Dada de alta de paciente
